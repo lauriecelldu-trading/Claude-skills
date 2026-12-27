@@ -4,7 +4,7 @@ Free skills for Claude, made from real work. I noticed I was asking for the same
 
 A skill is a short set of instructions. You add it once, and Claude knows how to do that job your way.
 
-**19 skills, 7 groups. Copy them, change them, make them yours.**
+**22 skills, 9 groups. Copy them, change them, make them yours.**
 
 ## The skills
 
@@ -64,6 +64,21 @@ I used these on [Chamonix Glide](https://github.com/lauriecelldu-trading/Chamoni
 |---|---|---|
 | [`receipts-to-claim`](everyday/receipts-to-claim/SKILL.md) | Turns receipt photos into a claim pack and letter | A complete claim, before the deadline |
 
+### Research: know before you decide
+
+| Skill | What it does | Why it helps |
+|---|---|---|
+| [`researcher`](research/researcher/SKILL.md) | Researches a topic, checks the sources and gives a clear answer | You know what is true, what isn't certain and what to do next |
+
+### Markets: understand the day
+
+| Skill | What it does | Why it helps |
+|---|---|---|
+| [`macro-markets-daily`](markets/macro-markets-daily/SKILL.md) | Writes a long-form morning post on what moved and why | One connected story in place of ten open tabs |
+| [`trade-idea`](markets/trade-idea/SKILL.md) | Builds one trade idea with entry, stop, targets and risk maths | You see the risk before the reward |
+
+These two are for education. They are not financial advice.
+
 ## How to use them
 
 **In the Claude app**
@@ -90,20 +105,21 @@ cp -r claude-skills/build/prd-interview ~/.claude/skills/
 
 - **Launch an app:** `prd-interview` → `lumina-design` + `ux-design-principles` → `fix-and-verify` → `linkedin-post-builder`
 - **Make a game:** `flow-game-builder` + `game-look-and-feel` → `fix-and-verify`
-- **Sell a product:** `digital-product-scout` → `linkedin-post-builder`
+- **Run a market newsletter:** `researcher` → `macro-markets-daily` → `trade-idea`
+- **Sell a product:** `researcher` → `digital-product-scout` → `linkedin-post-builder`
 - **Win a pitch:** `pitch-in-five` → `plain-english-explainer`
 
-## Trading skills
+## More on trading
 
-My Claude trading skills are not in this folder. You can find my trading products at [lauriecell.gumroad.com](https://lauriecell.gumroad.com).
+`macro-markets-daily` and `trade-idea` are free here. My full Claude trading skills are separate, at [lauriecell.gumroad.com](https://lauriecell.gumroad.com).
 
 ## Good to know
 
-- The 12 newer skills are first versions. If one gets something wrong, open an issue and tell me what happened.
+- The 15 newer skills are first versions. If one gets something wrong, open an issue and tell me what happened.
 - Skills guide Claude. They don't replace a lawyer, accountant or financial adviser.
 - Read any skill before you install it, including mine.
 
-The newer skills are `design-system-extractor`, `prd-interview`, `fix-and-verify`, `linkedin-post-builder`, `digital-product-scout`, `pitch-in-five`, `deal-check`, `voice-note-to-brief`, `steerco-one-pager`, `plain-english-explainer`, `ai-use-case-map` and `receipts-to-claim`.
+The newer skills are `design-system-extractor`, `prd-interview`, `fix-and-verify`, `linkedin-post-builder`, `digital-product-scout`, `pitch-in-five`, `deal-check`, `voice-note-to-brief`, `steerco-one-pager`, `plain-english-explainer`, `ai-use-case-map`, `receipts-to-claim`, `researcher`, `macro-markets-daily` and `trade-idea`.
 
 ## Make it yours
 
