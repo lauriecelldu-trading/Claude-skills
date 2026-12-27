@@ -52,14 +52,18 @@ One word for the stance. Then how to handle size and patience, and the single bi
 
 **Close:** "This is market commentary for education, not financial advice."
 
-## 4. Running it twice each morning
+## 4. Add the extras
 
-- **First run (6am):** gather facts, pick the story, write the full draft
-- **Second run (7am):** recheck every price, add anything new, fix the story if it changed, then finish. Mark the time the prices were checked.
+After the letter, on the same facts:
 
-If the second run finds a big change, rewrite the opening. Do not just add a line at the end.
+- **LinkedIn post:** 60 to 100 words, one idea per line, ending on the lesson
+- **Visual summary:** a link to the card deck, if there is one
+- **Sources:** each one named, with a link
+- **Facts for the next job:** every price with its time, type (index, spot or futures) and source, plus the calendar and the one story
 
-The author reads it before it is published.
+`daily-market-brief` can use those facts an hour later to build the designed email, WhatsApp message and deck. It rechecks the prices first.
+
+The author reads the letter before it is published.
 
 ## 5. Voice
 
@@ -74,6 +78,8 @@ The author reads it before it is published.
 
 - Every number has a source and a time from today
 - Weekday and date match, and event times are in the right time zone
-- Levels agree everywhere they appear
+- Levels agree everywhere they appear, and each says index, spot or futures
+- "Down this year" and "down from the high" are worked out separately
+- Nothing is described as trading while its market is closed
 - The five markets tell one connected story
 - The not-financial-advice line is there

@@ -1,0 +1,36 @@
+{
+  "brand": "Your Brand",
+  "label": "Daily brief",
+  "title": "Morning Market Brief",
+  "date": "Monday, 1 January (SAMPLE, made-up prices)",
+  "checked": "07:00 UK",
+  "macro": ["Say what happened and why, in two or three sentences.", "Say what it means for someone about to trade."],
+  "calendar": [["Wed, 7:00pm UK", "Central bank minutes", "Key risk"]],
+  "outlook": [
+    {"ticker": "MNQ", "bias": "LONG", "price": "20,000 futures", "note": "Support 19,900, resistance 20,200. The one reason that matters."},
+    {"ticker": "MGC", "bias": "NEUTRAL", "price": "3,000 futures", "note": "Range 2,970 to 3,030. Waiting for the dollar."}
+  ],
+  "limits": {"max_risk": 200, "min_rr": 2, "min_score": 7},
+  "price_note": "All levels are futures prices.",
+  "ideas": [
+    {"ticker": "MNQ", "dir": "LONG", "score": 7.5, "entry": 19950, "stop": 19900, "target1": 20050, "target": 20100, "point_value": 2},
+    {"ticker": "MGC", "dir": "SHORT", "score": 5.5, "entry": 3030, "stop": 3040, "target": 3005, "point_value": 10}
+  ],
+  "featured": {
+    "ticker": "MNQ",
+    "title": "MNQ long: pullback to support",
+    "thesis": "One or two plain sentences on why this idea makes sense today.",
+    "wrong_if": "Price trades at 19,900. Stand aside if the open gaps more than 100 points."
+  },
+  "insight": ["One lesson for today", "Two or three practical sentences that fit today's conditions."],
+  "biggest_risk": "Name one event and say what it could do to which market.",
+  "links": [["Visual summary", "https://example.com"]],
+  "disclaimer": "Education only, not financial advice. Futures can lose more than you put in.",
+  "sources": "Name each source here",
+  "whatsapp": {
+    "mood": "Cautiously risk on",
+    "markets": [["MNQ", "20,000. Drifting higher."], ["MGC", "3,000. Flat."]],
+    "event": "Central bank minutes, Wed 7:00pm UK",
+    "mindset": "Trade smaller and wait for clean setups."
+  }
+}
