@@ -23,6 +23,7 @@ Ask in two rounds of three or four questions. Offer choices where you can, with 
 **Round 2: only what is still open**
 
 - Accounts and login, or no login
+- Who can see and change what
 - What data is stored, and is any of it personal, financial or health data
 - Integrations and live data
 - Look and feel, plus one reference they like
@@ -46,6 +47,18 @@ If they say "you decide", decide, and list the choice under Assumptions.
 | Assumptions | Every choice you made for them |
 
 Go longer only when a team or client needs sign-off. Then add phases, risks, dependencies and open questions with an owner.
+
+### If the product uses AI
+
+Add a short section:
+
+- What goes in, what comes out, and which trusted sources it uses
+- What it may do alone, and what needs a person's yes
+- What people see when it is wrong, slow or unsure
+- How you will test it: ten real examples with the answers you expect
+- What data it keeps, and who can see it
+
+Never call it reliable until those tests have been run.
 
 ## 3. Write the builder prompt
 

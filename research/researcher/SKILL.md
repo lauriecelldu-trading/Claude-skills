@@ -53,7 +53,10 @@ When sources disagree, show both and explain why they might.
 3. **Key findings:** three to seven, each with its link
 4. **The other side:** the best case against
 5. **What we don't know,** and how to find out
-6. **Next step:** one action
+6. **What would change this answer,** and how easy the decision is to undo
+7. **Next step:** one action
+
+When comparing options, agree what matters before scoring them. Include "do nothing" as an option.
 
 Match the length to the decision. A quick check is a paragraph.
 

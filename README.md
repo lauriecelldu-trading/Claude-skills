@@ -4,7 +4,7 @@ Free skills for Claude, made from real work. I noticed I was asking for the same
 
 A skill is a short set of instructions. You add it once, and Claude knows how to do that job your way.
 
-**23 skills, 9 groups. Copy them, change them, make them yours.**
+**27 skills, 10 groups. Copy them, change them, make them yours.**
 
 ## The skills
 
@@ -55,8 +55,16 @@ I used these on [Chamonix Glide](https://github.com/lauriecelldu-trading/Chamoni
 |---|---|---|
 | [`voice-note-to-brief`](leadership/voice-note-to-brief/SKILL.md) | Turns a rambling voice note into a clear brief | Think out loud and lose nothing |
 | [`steerco-one-pager`](leadership/steerco-one-pager/SKILL.md) | A one-page update with the ask at the top | Busy leaders can decide in minutes |
+| [`transformation-planner`](leadership/transformation-planner/SKILL.md) | Turns a change programme into outcomes, owners, phases and decisions | Problems show up while they are still small |
 | [`plain-english-explainer`](leadership/plain-english-explainer/SKILL.md) | Explains technical things to smart non-specialists | Everyone in the room can follow |
 | [`ai-use-case-map`](leadership/ai-use-case-map/SKILL.md) | Finds and ranks where AI could really help | You start with the problem, not the tool |
+
+### Data: turn numbers into action
+
+| Skill | What it does | Why it helps |
+|---|---|---|
+| [`dashboard-planner`](data/dashboard-planner/SKILL.md) | Plans KPIs, data model, Power BI measures and layout | A dashboard people act on, with totals they trust |
+| [`wealth-crm-designer`](data/wealth-crm-designer/SKILL.md) | Designs CRM and client data for wealth and asset management | One agreed view of the client before you buy more software |
 
 ### Everyday: win back your evening
 
@@ -69,6 +77,7 @@ I used these on [Chamonix Glide](https://github.com/lauriecelldu-trading/Chamoni
 | Skill | What it does | Why it helps |
 |---|---|---|
 | [`researcher`](research/researcher/SKILL.md) | Researches a topic, checks the sources and gives a clear answer | You know what is true, what isn't certain and what to do next |
+| [`property-check`](research/property-check/SKILL.md) | Checks ownership, price, rent, costs and the bad case for a property | You see the ordinary year, not only the brochure |
 
 ### Markets: understand the day
 
@@ -116,11 +125,11 @@ The three market skills above are free here. My full Claude trading skills are s
 
 ## Good to know
 
-- The 16 newer skills are first versions. If one gets something wrong, open an issue and tell me what happened.
+- The 20 newer skills are first versions. If one gets something wrong, open an issue and tell me what happened.
 - Skills guide Claude. They don't replace a lawyer, accountant or financial adviser.
 - Read any skill before you install it, including mine.
 
-The newer skills are `design-system-extractor`, `prd-interview`, `fix-and-verify`, `linkedin-post-builder`, `digital-product-scout`, `pitch-in-five`, `deal-check`, `voice-note-to-brief`, `steerco-one-pager`, `plain-english-explainer`, `ai-use-case-map`, `receipts-to-claim`, `researcher`, `macro-markets-daily`, `daily-market-brief` and `trade-idea`.
+The newer skills are `design-system-extractor`, `prd-interview`, `fix-and-verify`, `linkedin-post-builder`, `digital-product-scout`, `pitch-in-five`, `deal-check`, `voice-note-to-brief`, `steerco-one-pager`, `plain-english-explainer`, `ai-use-case-map`, `receipts-to-claim`, `researcher`, `macro-markets-daily`, `daily-market-brief`, `trade-idea`, `transformation-planner`, `dashboard-planner`, `wealth-crm-designer` and `property-check`.
 
 ## Make it yours
 
