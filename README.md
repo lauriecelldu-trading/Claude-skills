@@ -1,0 +1,114 @@
+# Claude Skills by Lauriecell Du
+
+Free skills for Claude, made from real work. I noticed I was asking for the same things again and again, so I turned them into skills.
+
+A skill is a short set of instructions. You add it once, and Claude knows how to do that job your way.
+
+**19 skills, 7 groups. Copy them, change them, make them yours.**
+
+## The skills
+
+### Design: make it look good and work well
+
+| Skill | What it does | Why it helps |
+|---|---|---|
+| [`lumina-design`](design/lumina-design/SKILL.md) | My design system: calm, luxurious and minimal | Every page matches, with no need to explain your taste each time |
+| [`lumina-designer`](design/lumina-designer/SKILL.md) | A design agent that builds full pages and dashboards in Lumina | From idea to working page, faster |
+| [`ux-design-principles`](design/ux-design-principles/SKILL.md) | Rules for clear, usable, accessible design | Fewer pretty pages that nobody can read or use |
+| [`design-system-extractor`](design/design-system-extractor/SKILL.md) | Turns a website or brand document into design rules | New work matches a brand from day one |
+
+### Build: go from idea to working app
+
+| Skill | What it does | Why it helps |
+|---|---|---|
+| [`prd-interview`](build/prd-interview/SKILL.md) | Asks the right questions, then writes a one-page plan and builder prompt | Less rebuilding, because the thinking comes first |
+| [`fix-and-verify`](build/fix-and-verify/SKILL.md) | Turns "it feels wrong" into a test, a fix and proof | You don't need to speak code to get a bug fixed properly |
+
+### Games: make something people play with their body
+
+| Skill | What it does | Why it helps |
+|---|---|---|
+| [`flow-game-builder`](games/flow-game-builder/SKILL.md) | Physics, controls, camera and body tracking for browser games | Movement that feels right |
+| [`game-look-and-feel`](games/game-look-and-feel/SKILL.md) | Colour, light, animation, sound and on-screen help | A game people want to stay in |
+
+I used these on [Chamonix Glide](https://github.com/lauriecelldu-trading/ChamonixGlide), a skiing game you play with your body.
+
+### Content: share what you make
+
+| Skill | What it does | Why it helps |
+|---|---|---|
+| [`linkedin-post-builder`](content/linkedin-post-builder/SKILL.md) | Finds the point, the structure and the hook | No more staring at an empty page |
+| [`lauriecell-writing-style`](content/lauriecell-writing-style/SKILL.md) | My own writing rules | Use it as a template. Swap my voice for yours |
+| [`remotion-video`](content/remotion-video/SKILL.md) | Makes videos from code with Remotion | Change one line and render again, no editing software |
+| [`digital-product-scout`](content/digital-product-scout/SKILL.md) | Researches what people want before you make it | You build something with proof behind it |
+
+### Business: pitch it and protect it
+
+| Skill | What it does | Why it helps |
+|---|---|---|
+| [`pitch-in-five`](business/pitch-in-five/SKILL.md) | Story, slides, script and judge questions for a five-minute pitch | One clear idea that judges remember |
+| [`deal-check`](business/deal-check/SKILL.md) | Checks if an offer is real, fair and worth your time | You see what you would give up before you say yes |
+
+### Leadership: get to a decision
+
+| Skill | What it does | Why it helps |
+|---|---|---|
+| [`voice-note-to-brief`](leadership/voice-note-to-brief/SKILL.md) | Turns a rambling voice note into a clear brief | Think out loud and lose nothing |
+| [`steerco-one-pager`](leadership/steerco-one-pager/SKILL.md) | A one-page update with the ask at the top | Busy leaders can decide in minutes |
+| [`plain-english-explainer`](leadership/plain-english-explainer/SKILL.md) | Explains technical things to smart non-specialists | Everyone in the room can follow |
+| [`ai-use-case-map`](leadership/ai-use-case-map/SKILL.md) | Finds and ranks where AI could really help | You start with the problem, not the tool |
+
+### Everyday: win back your evening
+
+| Skill | What it does | Why it helps |
+|---|---|---|
+| [`receipts-to-claim`](everyday/receipts-to-claim/SKILL.md) | Turns receipt photos into a claim pack and letter | A complete claim, before the deadline |
+
+## How to use them
+
+**In the Claude app**
+
+1. Open the skill you want and download its `SKILL.md`. For `remotion-video`, download the whole folder and zip it.
+2. In Claude, open your settings, find Skills and upload the file.
+3. Ask for the job in your own words. Claude picks the skill.
+
+**In Claude Code**
+
+```bash
+git clone https://github.com/lauriecelldu-trading/claude-skills.git
+mkdir -p ~/.claude/skills
+cp -r claude-skills/build/prd-interview ~/.claude/skills/
+```
+
+## Try these first
+
+- "I have an app idea. Interview me and write the plan." → `prd-interview`
+- "Here's a messy voice note. What am I asking for?" → `voice-note-to-brief`
+- "I got this partnership email. Is it worth it?" → `deal-check`
+
+## Skills that work well together
+
+- **Launch an app:** `prd-interview` → `lumina-design` + `ux-design-principles` → `fix-and-verify` → `linkedin-post-builder`
+- **Make a game:** `flow-game-builder` + `game-look-and-feel` → `fix-and-verify`
+- **Sell a product:** `digital-product-scout` → `linkedin-post-builder`
+- **Win a pitch:** `pitch-in-five` → `plain-english-explainer`
+
+## Trading skills
+
+My Claude trading skills are not in this folder. You can find my trading products at [lauriecell.gumroad.com](https://lauriecell.gumroad.com).
+
+## Good to know
+
+- The 12 newer skills are first versions. If one gets something wrong, open an issue and tell me what happened.
+- Skills guide Claude. They don't replace a lawyer, accountant or financial adviser.
+- Read any skill before you install it, including mine.
+
+The newer skills are `design-system-extractor`, `prd-interview`, `fix-and-verify`, `linkedin-post-builder`, `digital-product-scout`, `pitch-in-five`, `deal-check`, `voice-note-to-brief`, `steerco-one-pager`, `plain-english-explainer`, `ai-use-case-map` and `receipts-to-claim`.
+
+## Make it yours
+
+These are free under the [MIT licence](LICENSE). Copy them, change them, share them. Just keep the licence note.
+
+Made by [Lauriecell Du](https://github.com/lauriecelldu-trading) with Claude.
+
+What do you keep asking Claude to do? That's your first skill.
