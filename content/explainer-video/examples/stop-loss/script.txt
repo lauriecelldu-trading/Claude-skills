@@ -1,0 +1,17 @@
+# id | caption, *key* words get the accent colour | pause after
+hook | One *small* order can *protect* your trading account. | 0.35
+name | It's called a *stop loss*. | 0.5
+how | Here's how it *works*. | 0.4
+buy | You *buy* at $100. | 0.35
+wrong | Then you pick the price where you're *wrong*. | 0.3
+say | Say, *$95*. | 0.4
+drop | If the price *falls* there, the order *sells* for you. | 0.35
+calm | No panic. No *hoping*. | 0.5
+why | And here's why that *matters*. | 0.4
+small | Lose *5%*, and you need about *5%* to recover. | 0.35
+big | But lose *50%*, and you need *100%*. | 0.55
+mind | Now keep one *thing* in mind. | 0.25
+gap | When the *crowd* rushes out, price can *jump* past your stop. | 0.35
+true | So it's a *plan*, not a guarantee. | 0.5
+end | Pick your *exit* before you *enter*. | 0.35
+save | And *save* this for your next trade. | 0.2

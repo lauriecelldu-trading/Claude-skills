@@ -1,0 +1,20 @@
+say | VWAP | vee wap
+hook | Many pro traders check *one* line before they buy *bitcoin*. | 0.35
+name | It's called *VWAP*. | 0.45
+what | It's the *average* price, but it counts how much was *traded*. | 0.45
+one | Say *1* bitcoin trades at $90,000. | 0.3
+three | Then *3* more trade at $100,000. | 0.35
+plain | The plain average is *$95,000*. | 0.35
+most | But *most* of the bitcoin sold for more. | 0.25
+vw | So VWAP is *$97,500*. | 0.55
+why | So why do traders *care*? | 0.4
+above | Price *above* the line? Today's average buyer is *winning*. | 0.35
+below | *Below* it? They're *losing*. | 0.45
+fair | And it's a *fair price* check. | 0.25
+paid | Buy far *above* it, and you *paid* more than average. | 0.35
+big | Big funds even use it to *grade* their own orders. | 0.55
+mind | But keep one thing in *mind*. | 0.3
+clock | Bitcoin never *closes*, so you choose when the line *resets*. | 0.35
+past | And it shows where price has *been*, not where it's *going*. | 0.5
+end | So check the *line* before you click *buy*. | 0.35
+save | And *save* this for your next *bitcoin* chart. | 0.2
