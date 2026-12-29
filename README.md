@@ -4,7 +4,7 @@ Free skills for Claude, made from real work. I noticed I was asking for the same
 
 A skill is a short set of instructions. You add it once, and Claude knows how to do that job your way.
 
-**28 skills, 10 groups. Copy them, change them, make them yours.**
+**29 skills, 10 groups. Copy them, change them, make them yours.**
 
 ## The skills
 
@@ -41,6 +41,7 @@ I used these on [Chamonix Glide](https://github.com/lauriecelldu-trading/Chamoni
 | [`lauriecell-writing-style`](content/lauriecell-writing-style/SKILL.md) | My own writing rules | Use it as a template. Swap my voice for yours |
 | [`remotion-video`](content/remotion-video/SKILL.md) | Makes videos from code with Remotion | Change one line and render again, no editing software |
 | [`explainer-video`](content/explainer-video/SKILL.md) | Turns an idea into a narrated vertical video with captions, animation, music and sound effects | People get a hard idea in under a minute |
+| [`paper-cut-film`](content/paper-cut-film/SKILL.md) | Makes animated films and invitations that look like cut paper, with real shadows, moving water, music and sound effects | A plain invite becomes something people keep |
 | [`digital-product-scout`](content/digital-product-scout/SKILL.md) | Researches what people want before you make it | You build something with proof behind it |
 
 **See it work:** I asked for VWAP, explained with bitcoin. This is what came back. Tap to watch, 51 seconds with sound.
@@ -48,6 +49,10 @@ I used these on [Chamonix Glide](https://github.com/lauriecelldu-trading/Chamoni
 [![Seesaw of bitcoins showing where the VWAP balances](content/explainer-video/examples/vwap-bitcoin/preview.gif)](content/explainer-video/examples/vwap-bitcoin/vwap-explained-with-bitcoin.mp4)
 
 The prices are made up. It is for education, not financial advice.
+
+**And in paper cut:** a week in Sicily, with fish in the sea, gelato and a volcano. Tap to watch, 52 seconds with sound.
+
+[![Paper-cut Sicily with a volcano, a sailing boat and fish](content/paper-cut-film/examples/preview.gif)](content/paper-cut-film/examples/sicily-paper-cut-film.mp4)
 
 ### Business: pitch it and protect it
 
@@ -100,7 +105,7 @@ These are for education. They are not financial advice.
 
 **In the Claude app**
 
-1. Open the skill you want and download its `SKILL.md`. For `remotion-video`, `explainer-video` and `daily-market-brief`, download the whole folder and zip it.
+1. Open the skill you want and download its `SKILL.md`. For `remotion-video`, `explainer-video`, `paper-cut-film` and `daily-market-brief`, download the whole folder and zip it.
 2. In Claude, open your settings, find Skills and upload the file.
 3. Ask for the job in your own words. Claude picks the skill.
 
@@ -118,6 +123,7 @@ cp -r claude-skills/build/prd-interview ~/.claude/skills/
 - "Here's a messy voice note. What am I asking for?" → `voice-note-to-brief`
 - "I got this partnership email. Is it worth it?" → `deal-check`
 - "Make a 45-second explainer on compound interest." → `explainer-video`
+- "Make a paper-cut birthday invite for my friend in Lisbon." → `paper-cut-film`
 
 ## Skills that work well together
 
@@ -133,11 +139,11 @@ The three market skills above are free here. My full Claude trading skills are s
 
 ## Good to know
 
-- The 21 newer skills are first versions. If one gets something wrong, open an issue and tell me what happened.
+- The 22 newer skills are first versions. If one gets something wrong, open an issue and tell me what happened.
 - Skills guide Claude. They don't replace a lawyer, accountant or financial adviser.
 - Read any skill before you install it, including mine.
 
-The newer skills are `design-system-extractor`, `prd-interview`, `fix-and-verify`, `linkedin-post-builder`, `digital-product-scout`, `pitch-in-five`, `deal-check`, `voice-note-to-brief`, `steerco-one-pager`, `plain-english-explainer`, `ai-use-case-map`, `receipts-to-claim`, `researcher`, `macro-markets-daily`, `daily-market-brief`, `trade-idea`, `transformation-planner`, `dashboard-planner`, `wealth-crm-designer`, `property-check` and `explainer-video`.
+The newer skills are `design-system-extractor`, `prd-interview`, `fix-and-verify`, `linkedin-post-builder`, `digital-product-scout`, `pitch-in-five`, `deal-check`, `voice-note-to-brief`, `steerco-one-pager`, `plain-english-explainer`, `ai-use-case-map`, `receipts-to-claim`, `researcher`, `macro-markets-daily`, `daily-market-brief`, `trade-idea`, `transformation-planner`, `dashboard-planner`, `wealth-crm-designer`, `property-check`, `explainer-video` and `paper-cut-film`.
 
 ## Make it yours
 
