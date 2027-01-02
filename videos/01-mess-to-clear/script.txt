@@ -1,0 +1,19 @@
+# id | caption, *key* words get the accent colour | pause after
+hook | Your best ideas arrive as a *mess*. | 0.3
+fix | Here's how to *fix* that in minutes. | 0.5
+say | You *ramble* into your phone on the way to work. | 0.3
+pile | A *date*, a budget, and *three* other ideas. | 0.45
+ask | So give the mess to *AI*, and ask four things. | 0.35
+a | What do I *want*? | 0.3
+b | What *must* be in it? | 0.3
+c | What did you *assume*? | 0.3
+d | And what do I still need to *answer*? | 0.45
+brief | Now it's a *brief* you can act on. | 1.1
+boss | Next, that *long* update for your boss. | 0.35
+top | Put the *decision* first. Then the *facts*. All on one *page*. | 0.55
+jarg | And the *technical* part nobody understands? | 0.35
+api | Use an everyday *example*. An API is a *waiter* between two apps. | 0.55
+mind | But *check* it. AI can guess wrong. | 0.35
+priv | And keep *private* work details out. | 0.55
+end | Copy the *prompt* in this post. The full skills are *free*. | 0.35
+try | Start with your *messiest* note today. | 0.2

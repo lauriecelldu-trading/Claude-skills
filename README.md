@@ -6,6 +6,14 @@ A skill is a short set of instructions. You add it once, and Claude knows how to
 
 **29 skills, 10 groups. Copy them, change them, make them yours.**
 
+## New here? Start with this
+
+**Steal this skill, part 1: from mess to clear.** Turn a rambling note into a clear brief. Tap to watch, 46 seconds with sound.
+
+[![A tangled scribble turning into neat lines](videos/01-mess-to-clear/preview.gif)](videos/01-mess-to-clear/mess-to-clear.mp4)
+
+[Get the prompt and the three skills from the video](videos/README.md)
+
 ## The skills
 
 ### Design: make it look good and work well
@@ -103,11 +111,13 @@ These are for education. They are not financial advice.
 
 ## How to use them
 
-**In the Claude app**
+**In the Claude app (on a computer)**
 
 1. Open the skill you want and download its `SKILL.md`. For `remotion-video`, `explainer-video`, `paper-cut-film` and `daily-market-brief`, download the whole folder and zip it.
-2. In Claude, open your settings, find Skills and upload the file.
-3. Ask for the job in your own words. Claude picks the skill.
+2. Go to [claude.ai/plugins](https://claude.ai/plugins), choose **Add**, then **Upload plugin**, and pick your file.
+3. Start a chat and ask for the job in your own words. Claude picks the skill.
+
+Skills work on free and paid plans. If yours doesn't run, check that code execution and file creation is on in Settings, under Capabilities. At work, your admin may need to allow it. Menus change, so see [Claude's guide](https://support.claude.com/en/articles/12512180) if yours looks different.
 
 **In Claude Code**
 
