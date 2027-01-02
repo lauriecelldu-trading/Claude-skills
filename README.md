@@ -12,7 +12,11 @@ A skill is a short set of instructions. You add it once, and Claude knows how to
 
 [![A tangled scribble turning into neat lines](videos/01-mess-to-clear/preview.gif)](videos/01-mess-to-clear/mess-to-clear.mp4)
 
-[Get the prompt and the three skills from the video](videos/README.md)
+**Also new: from app idea to app.** Plan it, build it and fix it without writing code. 42 seconds with sound.
+
+[![A plan turning into a plant app on a phone](videos/03-app-idea-to-app/preview.gif)](videos/03-app-idea-to-app/app-idea-to-app.mp4)
+
+[Get the prompts and skills from both videos](videos/README.md)
 
 ## The skills
 

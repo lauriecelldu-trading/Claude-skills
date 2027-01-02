@@ -1,0 +1,17 @@
+# id | caption, *key* words get the accent colour | pause after
+hook | Got an app idea? Don't *build* it yet. | 0.3
+start | Let AI *interview* you first. | 0.5
+one | Who is it *for*? | 0.4
+two | What's the *one* thing it must do well? | 0.4
+three | And what can *wait*? | 0.5
+plan | Your answers become a *one-page* plan. | 1.0
+paste | *Paste* that into an AI app builder, and it starts *building*. | 0.6
+brk | Then something feels *wrong*. | 0.75
+dont | Don't just say, *fix it*. | 0.45
+did | Say what you *did*, what you *saw*, and what you *expected*. | 0.9
+look | Next, make it *easy* to use. | 0.35
+thumb | Big *buttons*. Clear *words*. Text you can *read*. | 0.6
+test | But *test* it yourself. AI makes mistakes. | 0.35
+money | And ask an *expert* if it handles money or private data. | 0.55
+end | Copy the *prompt* in this post. The full skills are *free*. | 0.35
+try | Which idea will you *start* today? | 0.25
